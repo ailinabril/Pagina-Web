@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de ropa</title>
+
+    <!---vinculacion de los otros archivos--->
+    <link rel = "stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <header class="header"> <!--- encabezado de la página --->
+
+        <div class="menu container"> <!--- contenedor que guarda el menú --->
+            <a href="#" class="logo">logo</a> <!--- logo de la página --->
+            <input type="checkbox" id="menu" /> <!--- es para abrir y cerrar el menu en pantallas chicas --->
+            <label for="menu">  <!-- este label está conectado con la casilla de arriba, cuando haces clic en la imagen, se activa o desactiva el checkbox -->
+                <img src="Imagenes/menu.png" class="menu-icono" alt="menu"> <!--- imagen del icono del menu --->   
+            </label>
+            <nav class="nav"> <!--- menú de navegación --->
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                </ul>
+            </nav>
+            <div>
+                <ul>
+                    <li class="submenu"> <!--- submenu para el carrito de compras --->
+                        <img src="Imagenes/car.svg" id="img-carrito" alt="carrito"> <!--- imagen del carrito de compras --->
+                        <div class="carrito"> <!--- contenido del carrito de compras --->
+                            <table id="lista-carrito"> <!--- tabla para mostrar los productos en el carrito --->
+                                <thead>
+                                    <tr> <!--- encabezados de la tabla --->
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody> <!--- cuerpo de la tabla donde se agregarán los productos --->
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-2">Vaciar Carrito</a> <!--- botón para vaciar el carrito de compras --->
+                            </table>
+
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="header.content conainer"> <!--- contenido del encabezado --->
+            <div class="header-img"> <!--- imagen del encabezado --->
+                <img src="Imagenes/right1.avif" alt=""> <!--- imagen del encabezado --->
+            </div>
+            <div class="header-txt">
+                <h1>Ofertas especiales ¡FIN DE TEMPORADA!</h1> <!--- título del encabezado --->
+                <p>No te pierdas de estas incribles ofertas</p> <!--- descripción del encabezado --->
+                <a href="#" class="btn-1">Informacion</a> <!--- botón para explorar los productos --->
+            </div>
+
+        </div>
+    </header>
+
+    <section class="ofertas container"> <!--- sección de ofertas --->
+        <div class="oferta-1">
+            <img src="Imagenes/OFERTA 1.png" alt="Oferta 1">
+        </div>
+        <div class="oferta-texto"> <!--- texto de la oferta --->
+            <h3>Producto 1</h3> <!--- nombre del producto --->
+            <a href="#" class="btn-2">Informacion</a> <!--- botón para tener informacion del producto --->
+        </div>
+
+         <div class="oferta-2">
+            <img src="Imagenes/OFERTA 2.png" alt="Oferta 2">
+        </div>
+        <div class="oferta-texto"> <!--- texto de la oferta --->
+            <h3>Producto 2</h3> <!--- nombre del producto --->
+            <a href="#" class="btn-2">Informacion</a> <!--- botón para tener informacion del producto --->
+        </div>
+
+        <div class="oferta-3">
+            <img src="Imagenes/OFERTA 3.png" alt="Oferta 3">
+        </div>
+        <div class="oferta-texto"> <!--- texto de la oferta --->
+            <h3>Producto 3</h3> <!--- nombre del producto --->
+            <a href="#" class="btn-2">Informacion</a> <!--- botón para tener informacion del producto --->
+        </div>
+
+    </section>
+
+    
+    
+    
+
+
+
+
+
+    <!---archivo de javascript --->
+    <script src="scrip.js"></script>
+</body>
+</html>
